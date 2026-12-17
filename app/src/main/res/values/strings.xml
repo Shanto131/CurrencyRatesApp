@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Currency Rates</string>
+    <string name="screen_title">Currency Rates</string>
+    <string name="base_currency">Base currency: USD</string>
+    <string name="search_hint">Search currency (e.g. EUR, GBP)</string>
+    <string name="refresh">Refresh</string>
+    <string name="loading">Loading currency rates…</string>
+    <string name="load_error">Unable to load currency rates. Check your internet connection and try again.</string>
+    <string name="empty_rates">No currency rates found.</string>
+    <string name="rate_format">%1$s – %2$.3f</string>
+</resources>
